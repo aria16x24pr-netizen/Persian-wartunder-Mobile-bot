@@ -1,0 +1,30 @@
+{
+ "itpsv90-tank-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Kalustoesittely_itsen%C3%A4isyysp%C3%A4iv%C3%A4_2015_18_Leopard_2_Marksman.JPG/960px-Kalustoesittely_itsen%C3%A4isyysp%C3%A4iv%C3%A4_2015_18_Leopard_2_Marksman.JPG",
+  "photo_source": "commons",
+  "title": "File:Kalustoesittely itsenäisyyspäivä 2015 18 Leopard 2 Marksman.JPG",
+  "query": "category:Leopard 2 Marksman",
+  "name": "ItPsV 90"
+ },
+ "marlboroughbattleship-naval-greatbritain": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Royal_Navy_during_the_First_World_War_Q17884.jpg",
+  "photo_source": "commons",
+  "title": "File:The Royal Navy during the First World War Q17884.jpg",
+  "query": "category:HMS Marlborough (ship, 1912)",
+  "name": "Marlborough battleship"
+ },
+ "firecrest-aircraft-greatbritain": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Blackburn_YA1.png",
+  "photo_source": "commons",
+  "title": "File:Blackburn YA1.png",
+  "query": "category:Blackburn Firecrest",
+  "name": "Firecrest"
+ },
+ "j6k1-aircraft-japan": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Kawanishi_J6K_Jinpu.jpg",
+  "photo_source": "commons",
+  "title": "File:Kawanishi J6K Jinpu.jpg",
+  "query": "category:Kawanishi J6K",
+  "name": "J6K1"
+ }
+}

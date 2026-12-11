@@ -1,0 +1,800 @@
+{
+ "aec-aa-united-kingdom-tank-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/AEC_Armoured_Car.jpg/960px-AEC_Armoured_Car.jpg",
+  "photo_source": "commons",
+  "title": "File:AEC Armoured Car.jpg",
+  "query": "AEC armoured car",
+  "name": "AEC AA (United Kingdom)"
+ },
+ "t32e1-tank-usa": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Heavy_Tank%2C_T32.png",
+  "photo_source": "commons",
+  "title": "File:Heavy Tank, T32.png",
+  "query": "T32 heavy tank",
+  "name": "T32E1"
+ },
+ "mars-15-france-tank-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/People_at_the_Champ-de-Mars15.JPG/960px-People_at_the_Champ-de-Mars15.JPG",
+  "photo_source": "commons",
+  "title": "File:People at the Champ-de-Mars15.JPG",
+  "query": "intitle:mars15",
+  "name": "MARS 15 (France)"
+ },
+ "m60a2-tank-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Bouse-Camp_Bouse-M60A2_Patton_Military_Tank.jpg/960px-Bouse-Camp_Bouse-M60A2_Patton_Military_Tank.jpg",
+  "photo_source": "commons",
+  "title": "File:Bouse-Camp Bouse-M60A2 Patton Military Tank.jpg",
+  "query": "intitle:m60a2",
+  "name": "M60A2"
+ },
+ "vextra-105-france-tank-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/VEXTRA_TML_105.jpg/960px-VEXTRA_TML_105.jpg",
+  "photo_source": "commons",
+  "title": "File:VEXTRA TML 105.jpg",
+  "query": "Vextra 105",
+  "name": "Vextra 105 (France)"
+ },
+ "xm975-tank-usa": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Launched_Roland_missile.jpg",
+  "photo_source": "commons",
+  "title": "File:Launched Roland missile.jpg",
+  "query": "XM975 Roland",
+  "name": "XM975"
+ },
+ "sd-kfz-251-21-tank-germany": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Sdkfz_251.21_drilling.jpg",
+  "photo_source": "commons",
+  "title": "File:Sdkfz 251.21 drilling.jpg",
+  "query": "Sd.Kfz. 251/21",
+  "name": "Sd. Kfz. 251/21"
+ },
+ "r3-t106-fa-italy-tank-germany": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/NWFB_T106.jpg/960px-NWFB_T106.jpg",
+  "photo_source": "commons",
+  "title": "File:NWFB T106.jpg",
+  "query": "intitle:t106",
+  "name": "R3 T106 FA (Italy)"
+ },
+ "rakjpz-ii-hot-tank-germany": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Een_MBB_Bo_105_met_HOT_anti-tank_wapensysteem_tijdens_de_vlucht%3B_hetzelfde_systeem_is_ook_op_de_%22Raketenjagdpanzer%22_van_het_Duitse_Leger_aangebracht_zoals_op_de_onderste_foto_te_zien_is_%282157_033035%29.jpg/960px-thumbnail.jpg",
+  "photo_source": "commons",
+  "title": "File:Een MBB Bo 105 met HOT anti-tank wapensysteem tijdens de vlucht; hetzelfde systeem is ook op de \"Raketenjagdpanzer\" van het Duitse Leger aangebracht zoals op de onderste foto te zien is (2157 033035).jpg",
+  "query": "Raketenjagdpanzer HOT",
+  "name": "RakJPz II (HOT)"
+ },
+ "begleitpanzer-57-tank-germany": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/AIFSV_Side.png/960px-AIFSV_Side.png",
+  "photo_source": "commons",
+  "title": "File:AIFSV Side.png",
+  "query": "Begleitpanzer 57 AIFSV",
+  "name": "Begleitpanzer 57"
+ },
+ "puma-vjtf-tank-germany": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Puma-IFV_VJTF_cams_right_rear_Klietz_2025.JPG/960px-Puma-IFV_VJTF_cams_right_rear_Klietz_2025.JPG",
+  "photo_source": "commons",
+  "title": "File:Puma-IFV VJTF cams right rear Klietz 2025.JPG",
+  "query": "Puma IFV VJTF",
+  "name": "Puma VJTF"
+ },
+ "zis-12-94-km-obtainable-until-tech-tree-tank-ussr": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/ZiS-12_%2894-KM%29_1.jpg",
+  "photo_source": "commons",
+  "title": "File:ZiS-12 (94-KM) 1.jpg",
+  "query": "ZiS-12 94-KM",
+  "name": "ZiS-12 (94-KM) (obtainable until tech tree update)"
+ },
+ "ptl02-tank-china": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/WMA301_%28PTL02%29_used_by_Myanmar_Tatmadaw_%28Army%29.png/960px-WMA301_%28PTL02%29_used_by_Myanmar_Tatmadaw_%28Army%29.png",
+  "photo_source": "commons",
+  "title": "File:WMA301 (PTL02) used by Myanmar Tatmadaw (Army).png",
+  "query": "PTL02",
+  "name": "PTL02"
+ },
+ "na-to-tank-japan": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Rear_view_of_Type_5_Na-To.jpg",
+  "photo_source": "commons",
+  "title": "File:Rear view of Type 5 Na-To.jpg",
+  "query": "Type 5 Na-To tank destroyer",
+  "name": "Na-To"
+ },
+ "ho-ri-prototype-tank-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Experimental_Type_5_gun_tank_Ho-Ri_mock-up_scale_model_01.jpg/960px-Experimental_Type_5_gun_tank_Ho-Ri_mock-up_scale_model_01.jpg",
+  "photo_source": "commons",
+  "title": "File:Experimental Type 5 gun tank Ho-Ri mock-up scale model 01.jpg",
+  "query": "Ho-Ri tank destroyer",
+  "name": "Ho-Ri Prototype"
+ },
+ "type-60-sprg-c-tank-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/JGSDF_Type60_RR%28SP%29.jpg/960px-JGSDF_Type60_RR%28SP%29.jpg",
+  "photo_source": "commons",
+  "title": "File:JGSDF Type60 RR(SP).jpg",
+  "query": "intitle:type60",
+  "name": "Type 60 SPRG (C)"
+ },
+ "type-75-sph-tank-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/JGSDF_Type75_15HSP.jpg/960px-JGSDF_Type75_15HSP.jpg",
+  "photo_source": "commons",
+  "title": "File:JGSDF Type75 15HSP.jpg",
+  "query": "Type 75 self-propelled howitzer",
+  "name": "Type 75 SPH"
+ },
+ "ho-ri-production-tank-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Experimental_Type_5_gun_tank_Ho-Ri_mock-up_scale_model_01.jpg/960px-Experimental_Type_5_gun_tank_Ho-Ri_mock-up_scale_model_01.jpg",
+  "photo_source": "commons",
+  "title": "File:Experimental Type 5 gun tank Ho-Ri mock-up scale model 01.jpg",
+  "query": "Ho-Ri tank destroyer",
+  "name": "Ho-Ri Production"
+ },
+ "p-47m-1-re-aircraft-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/P47M_Gerippe.jpg/960px-P47M_Gerippe.jpg",
+  "photo_source": "commons",
+  "title": "File:P47M Gerippe.jpg",
+  "query": "intitle:p47m",
+  "name": "P-47M-1-RE"
+ },
+ "su-2-mv-5-aircraft-ussr": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Antonov_An-124-100%2C_Sukhoi_Su-27%2C_Sukhoi_Su-30_%284712407476%29.jpg/960px-Antonov_An-124-100%2C_Sukhoi_Su-27%2C_Sukhoi_Su-30_%284712407476%29.jpg",
+  "photo_source": "commons",
+  "title": "File:Antonov An-124-100, Sukhoi Su-27, Sukhoi Su-30 (4712407476).jpg",
+  "query": "Sukhoi Su-2 aircraft",
+  "name": "Su-2 MV-5"
+ },
+ "lagg-3-8-aircraft-ussr": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Finnish_Air_Force_LaGG-3.jpg",
+  "photo_source": "commons",
+  "title": "File:Finnish Air Force LaGG-3.jpg",
+  "query": "LaGG-3 aircraft",
+  "name": "LaGG-3-8"
+ },
+ "ki-10-ii-aircraft-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Kawasaki%2C_Ki-10_2.jpg/960px-Kawasaki%2C_Ki-10_2.jpg",
+  "photo_source": "commons",
+  "title": "File:Kawasaki, Ki-10 2.jpg",
+  "query": "Kawasaki Ki-10 aircraft",
+  "name": "Ki-10-II"
+ },
+ "ki-21-ia-aircraft-japan": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Collapsed_japanese_bomber_at_Timor.jpg",
+  "photo_source": "commons",
+  "title": "File:Collapsed japanese bomber at Timor.jpg",
+  "query": "Mitsubishi Ki-21 bomber",
+  "name": "Ki-21-Ia"
+ },
+ "b6n1-model-11-aircraft-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/752nd_Kokutai_Nakajima_B6N2_Tenzan_in_formation.jpg/960px-752nd_Kokutai_Nakajima_B6N2_Tenzan_in_formation.jpg",
+  "photo_source": "commons",
+  "title": "File:752nd Kokutai Nakajima B6N2 Tenzan in formation.jpg",
+  "query": "Nakajima B6N Tenzan",
+  "name": "B6N1 Model 11"
+ },
+ "ki-44-i-34-aircraft-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Captured_Nakajima_Ki-44_in_flight.jpeg/960px-Captured_Nakajima_Ki-44_in_flight.jpeg",
+  "photo_source": "commons",
+  "title": "File:Captured Nakajima Ki-44 in flight.jpeg",
+  "query": "Nakajima Ki-44 Shoki",
+  "name": "Ki-44-I 34"
+ },
+ "ki-44-i-aircraft-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Captured_Nakajima_Ki-44_in_flight.jpeg/960px-Captured_Nakajima_Ki-44_in_flight.jpeg",
+  "photo_source": "commons",
+  "title": "File:Captured Nakajima Ki-44 in flight.jpeg",
+  "query": "Nakajima Ki-44 Shoki",
+  "name": "Ki-44-I"
+ },
+ "b6n2-model-12-aircraft-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/752nd_Kokutai_Nakajima_B6N2_Tenzan_in_formation.jpg/960px-752nd_Kokutai_Nakajima_B6N2_Tenzan_in_formation.jpg",
+  "photo_source": "commons",
+  "title": "File:752nd Kokutai Nakajima B6N2 Tenzan in formation.jpg",
+  "query": "Nakajima B6N Tenzan",
+  "name": "B6N2 Model 12"
+ },
+ "ki-49-iib-aircraft-japan": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/A_squadron_of_Nakajima_Ki-49_Donryu_%22Helen%22.jpg",
+  "photo_source": "commons",
+  "title": "File:A squadron of Nakajima Ki-49 Donryu \"Helen\".jpg",
+  "query": "Nakajima Ki-49 Donryu",
+  "name": "Ki-49-IIb"
+ },
+ "p1y1-mod-11-aircraft-japan": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/P1Y_Kyokkou_Aurora_or_Ginga_Milky_Way_Frances_P1Y-1.jpg",
+  "photo_source": "commons",
+  "title": "File:P1Y Kyokkou Aurora or Ginga Milky Way Frances P1Y-1.jpg",
+  "query": "Yokosuka P1Y Ginga",
+  "name": "P1Y1 mod. 11"
+ },
+ "a6m3-mod-22-aircraft-japan": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/A6M3_Model32-common.jpg",
+  "photo_source": "commons",
+  "title": "File:A6M3 Model32-common.jpg",
+  "query": "Mitsubishi A6M3 Zero",
+  "name": "A6M3 mod. 22"
+ },
+ "ki-43-iii-otsu-aircraft-japan": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/KI-43.jpg",
+  "photo_source": "commons",
+  "title": "File:KI-43.jpg",
+  "query": "Nakajima Ki-43 Hayabusa",
+  "name": "Ki-43-III otsu"
+ },
+ "g5n1-aircraft-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/G5N-5s.jpg/960px-G5N-5s.jpg",
+  "photo_source": "commons",
+  "title": "File:G5N-5s.jpg",
+  "query": "Nakajima G5N Shinzan",
+  "name": "G5N1"
+ },
+ "ki-67-i-ko-aircraft-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Army_Type4_Hiryu_Heavy_Bomber_%28Ki-67%29%281_20th_model%29_01.jpg/960px-Army_Type4_Hiryu_Heavy_Bomber_%28Ki-67%29%281_20th_model%29_01.jpg",
+  "photo_source": "commons",
+  "title": "File:Army Type4 Hiryu Heavy Bomber (Ki-67)(1 20th model) 01.jpg",
+  "query": "Mitsubishi Ki-67 Hiryu",
+  "name": "Ki-67-I Ko"
+ },
+ "a7m1-nk9h-aircraft-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Mitsubishi_A7M2_in_a_hangar%2C_circa_in_late_1945_%2880-G-193473%29.jpg/960px-Mitsubishi_A7M2_in_a_hangar%2C_circa_in_late_1945_%2880-G-193473%29.jpg",
+  "photo_source": "commons",
+  "title": "File:Mitsubishi A7M2 in a hangar, circa in late 1945 (80-G-193473).jpg",
+  "query": "Mitsubishi A7M Reppu",
+  "name": "A7M1 (NK9H)"
+ },
+ "j2m2-aircraft-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/01_00094427_Mitsubishi_J2M_Raiden_%22%22Jack%22%22.jpg/960px-01_00094427_Mitsubishi_J2M_Raiden_%22%22Jack%22%22.jpg",
+  "photo_source": "commons",
+  "title": "File:01 00094427 Mitsubishi J2M Raiden \"\"Jack\"\".jpg",
+  "query": "Mitsubishi J2M Raiden",
+  "name": "J2M2"
+ },
+ "ki-67-i-otsu-aircraft-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Army_Type4_Hiryu_Heavy_Bomber_%28Ki-67%29%281_20th_model%29_01.jpg/960px-Army_Type4_Hiryu_Heavy_Bomber_%28Ki-67%29%281_20th_model%29_01.jpg",
+  "photo_source": "commons",
+  "title": "File:Army Type4 Hiryu Heavy Bomber (Ki-67)(1 20th model) 01.jpg",
+  "query": "Mitsubishi Ki-67 Hiryu",
+  "name": "Ki-67-I otsu"
+ },
+ "j2m5-aircraft-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/01_00094427_Mitsubishi_J2M_Raiden_%22%22Jack%22%22.jpg/960px-01_00094427_Mitsubishi_J2M_Raiden_%22%22Jack%22%22.jpg",
+  "photo_source": "commons",
+  "title": "File:01 00094427 Mitsubishi J2M Raiden \"\"Jack\"\".jpg",
+  "query": "Mitsubishi J2M Raiden",
+  "name": "J2M5"
+ },
+ "thunderbolt-mk-1-aircraft-greatbritain": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/356th_Fighter_Group_-_P-47_Thunderbolt_42-74702_at_RAF_Goxhill.jpg/960px-356th_Fighter_Group_-_P-47_Thunderbolt_42-74702_at_RAF_Goxhill.jpg",
+  "photo_source": "commons",
+  "title": "File:356th Fighter Group - P-47 Thunderbolt 42-74702 at RAF Goxhill.jpg",
+  "query": "P-47 Thunderbolt RAF aircraft",
+  "name": "Thunderbolt Mk.1"
+ },
+ "firebrand-tf-mk-iv-aircraft-greatbritain": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Blackburn-Firebrand.png/960px-Blackburn-Firebrand.png",
+  "photo_source": "commons",
+  "title": "File:Blackburn-Firebrand.png",
+  "query": "Blackburn Firebrand aircraft",
+  "name": "Firebrand TF Mk IV"
+ },
+ "uss-penescola-naval-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Launch_of_USS_Pensacola_%28CA-24%29_at_Brooklyn_Navy_Yard_1929.jpeg/960px-Launch_of_USS_Pensacola_%28CA-24%29_at_Brooklyn_Navy_Yard_1929.jpeg",
+  "photo_source": "commons",
+  "title": "File:Launch of USS Pensacola (CA-24) at Brooklyn Navy Yard 1929.jpeg",
+  "query": "USS Pensacola CA-24 cruiser",
+  "name": "USS Penescola"
+ },
+ "uss-tenessee-naval-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/BB-43-LVT-okinawa.jpg/960px-BB-43-LVT-okinawa.jpg",
+  "photo_source": "commons",
+  "title": "File:BB-43-LVT-okinawa.jpg",
+  "query": "USS Tennessee BB-43 battleship",
+  "name": "USS Tenessee"
+ },
+ "type-vii-class-naval-germany": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/37_mm_Flak_M42_LM42U.png/960px-37_mm_Flak_M42_LM42U.png",
+  "photo_source": "commons",
+  "title": "File:37 mm Flak M42 LM42U.png",
+  "query": "Type VII U-boat submarine",
+  "name": "Type VII-class"
+ },
+ "sms-baden-naval-germany": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Bundesarchiv_Bild_183-R17062%2C_Linienschiff_%22Baden%22.jpg/960px-Bundesarchiv_Bild_183-R17062%2C_Linienschiff_%22Baden%22.jpg",
+  "photo_source": "commons",
+  "title": "File:Bundesarchiv Bild 183-R17062, Linienschiff \"Baden\".jpg",
+  "query": "SMS Baden battleship",
+  "name": "SMS Baden"
+ },
+ "hnlms-walrus-class-naval-germany": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Dutch_submarine_HNLMS_Walrus_%28SSK_S802%29.jpg/960px-Dutch_submarine_HNLMS_Walrus_%28SSK_S802%29.jpg",
+  "photo_source": "commons",
+  "title": "File:Dutch submarine HNLMS Walrus (SSK S802).jpg",
+  "query": "Walrus class submarine HNLMS",
+  "name": "HNLMS Walrus-class"
+ },
+ "type-k-class-naval-ussr": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/K219-DN-SC-87-00808.JPEG/960px-K219-DN-SC-87-00808.JPEG",
+  "photo_source": "commons",
+  "title": "File:K219-DN-SC-87-00808.JPEG",
+  "query": "K-21 Soviet submarine",
+  "name": "Type K-class"
+ },
+ "l-4-naval-ussr": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/L-4_Garibaldiec.JPG/960px-L-4_Garibaldiec.JPG",
+  "photo_source": "commons",
+  "title": "File:L-4 Garibaldiec.JPG",
+  "query": "L-4 Soviet submarine",
+  "name": "L-4"
+ },
+ "pr-69-naval-ussr": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/KronshtadtUnderConstruction1June1942.jpg",
+  "photo_source": "commons",
+  "title": "File:KronshtadtUnderConstruction1June1942.jpg",
+  "query": "Kronshtadt battlecruiser",
+  "name": "Pr. 69"
+ },
+ "pr-61m-naval-ussr": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/27KashinClassRefuellingOffMoroccoJan1970.jpg",
+  "photo_source": "commons",
+  "title": "File:27KashinClassRefuellingOffMoroccoJan1970.jpg",
+  "query": "Kashin class destroyer",
+  "name": "Pr. 61M"
+ },
+ "pr-11352-naval-ussr": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Ilyushin_Il-38_flies_over_a_Krivak-class_frigate_in_1979.jpg",
+  "photo_source": "commons",
+  "title": "File:Ilyushin Il-38 flies over a Krivak-class frigate in 1979.jpg",
+  "query": "Krivak class frigate Project 1135",
+  "name": "Pr. 11352"
+ },
+ "pr-1155-naval-ussr": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/An_aerial_starboard_quarter_view_of_the_Soviet_Udaloy_class_guided_missile_destroyer_464_%28DDG_464%29_underway_-_DPLA_-_6758c49a4a802415a22d919cc66901b9.jpeg/960px-An_aerial_starboard_quarter_view_of_the_Soviet_Udaloy_class_guided_missile_destroyer_464_%28DDG_464%29_underway_-_DPLA_-_6758c49a4a802415a22d919cc66901b9.jpeg",
+  "photo_source": "commons",
+  "title": "File:An aerial starboard quarter view of the Soviet Udaloy class guided missile destroyer 464 (DDG 464) underway - DPLA - 6758c49a4a802415a22d919cc66901b9.jpeg",
+  "query": "Udaloy class destroyer",
+  "name": "Pr. 1155"
+ },
+ "pr-956-naval-ussr": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/A_port_view_of_the_Soviet_Sovremenny_class_destroyer_BEZUPRECHNY_underway._The_ship_is_observing_NATO_ships_participating_in_exercise_NORTHERN_WEDDING_%2786_DN-SC-87-04473.jpg/960px-thumbnail.jpg",
+  "photo_source": "commons",
+  "title": "File:A port view of the Soviet Sovremenny class destroyer BEZUPRECHNY underway. The ship is observing NATO ships participating in exercise NORTHERN WEDDING '86 DN-SC-87-04473.jpg",
+  "query": "Sovremennyy class destroyer",
+  "name": "Pr. 956"
+ },
+ "pr-11540-naval-ussr": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Frigate_Neustrashimy_%28FF_712%29_188.jpg/960px-Frigate_Neustrashimy_%28FF_712%29_188.jpg",
+  "photo_source": "commons",
+  "title": "File:Frigate Neustrashimy (FF 712) 188.jpg",
+  "query": "Neustrashimy class frigate",
+  "name": "Pr. 11540"
+ },
+ "pr-11661k-naval-ussr": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Gepard_3.9_frigate_Quang_Trung_%28016%29_of_Vietnam_People%27s_Navy_in_MILAN2022_-_2.jpg/960px-Gepard_3.9_frigate_Quang_Trung_%28016%29_of_Vietnam_People%27s_Navy_in_MILAN2022_-_2.jpg",
+  "photo_source": "commons",
+  "title": "File:Gepard 3.9 frigate Quang Trung (016) of Vietnam People's Navy in MILAN2022 - 2.jpg",
+  "query": "Gepard class frigate Project 11661",
+  "name": "Pr. 11661K"
+ },
+ "pr-1144-naval-ussr": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/On_board_the_nuclear-powered_cruiser_Peter_the_Great_%28Pyotr_Velikiy%29.jpeg/960px-On_board_the_nuclear-powered_cruiser_Peter_the_Great_%28Pyotr_Velikiy%29.jpeg",
+  "photo_source": "commons",
+  "title": "File:On board the nuclear-powered cruiser Peter the Great (Pyotr Velikiy).jpeg",
+  "query": "Pyotr Velikiy cruiser",
+  "name": "Pr. 1144"
+ },
+ "pr-1134b-naval-ussr": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/A_starboard_beam_view_of_the_Soviet_Kara_class_guided_missile_cruiser_AZOV_underway_-_DPLA_-_3e7980f011fc75036f18c14ab41c1962.jpeg/960px-A_starboard_beam_view_of_the_Soviet_Kara_class_guided_missile_cruiser_AZOV_underway_-_DPLA_-_3e7980f011fc75036f18c14ab41c1962.jpeg",
+  "photo_source": "commons",
+  "title": "File:A starboard beam view of the Soviet Kara class guided missile cruiser AZOV underway - DPLA - 3e7980f011fc75036f18c14ab41c1962.jpeg",
+  "query": "Kara class cruiser",
+  "name": "Pr. 1134B"
+ },
+ "pr-885-naval-ussr": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Model_Yasen-class_submarine_at_the_exhibition_%C2%ABArmy_2016%C2%BB.jpg/960px-Model_Yasen-class_submarine_at_the_exhibition_%C2%ABArmy_2016%C2%BB.jpg",
+  "photo_source": "commons",
+  "title": "File:Model Yasen-class submarine at the exhibition «Army 2016».jpg",
+  "query": "Yasen class submarine Severodvinsk",
+  "name": "Pr. 885"
+ },
+ "pr-971-naval-ussr": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Akula_%28Typhoon%29_class_submarine_DD-ST-85-06625.jpg/960px-Akula_%28Typhoon%29_class_submarine_DD-ST-85-06625.jpg",
+  "photo_source": "commons",
+  "title": "File:Akula (Typhoon) class submarine DD-ST-85-06625.jpg",
+  "query": "Akula class submarine",
+  "name": "Pr. 971"
+ },
+ "ijn-sendai-naval-japan": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Sendai_class_light_cruiser.jpg",
+  "photo_source": "commons",
+  "title": "File:Sendai class light cruiser.jpg",
+  "query": "Japanese cruiser Sendai",
+  "name": "IJN Sendai"
+ },
+ "ijn-tone-naval-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/80-G-351739_Japanese_Cruiser_TONE.tif/lossy-page1-960px-80-G-351739_Japanese_Cruiser_TONE.tif.jpg",
+  "photo_source": "commons",
+  "title": "File:80-G-351739 Japanese Cruiser TONE.tif",
+  "query": "Japanese cruiser Tone",
+  "name": "IJN Tone"
+ },
+ "ijn-hyuga-naval-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/80-G-351364_Japanese_Battleship_HYUGA.tif/lossy-page1-960px-80-G-351364_Japanese_Battleship_HYUGA.tif.jpg",
+  "photo_source": "commons",
+  "title": "File:80-G-351364 Japanese Battleship HYUGA.tif",
+  "query": "Japanese battleship Hyuga",
+  "name": "IJN Hyuga"
+ },
+ "ijn-settsu-naval-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/80-G-351751_Japanese_Target_Ship_SETTSU_%28ex-battleship%29.tif/lossy-page1-960px-80-G-351751_Japanese_Target_Ship_SETTSU_%28ex-battleship%29.tif.jpg",
+  "photo_source": "commons",
+  "title": "File:80-G-351751 Japanese Target Ship SETTSU (ex-battleship).tif",
+  "query": "Japanese battleship Settsu",
+  "name": "IJN Settsu"
+ },
+ "ijn-ise-naval-japan": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/480107_battleship_Ise.jpg",
+  "photo_source": "commons",
+  "title": "File:480107 battleship Ise.jpg",
+  "query": "Japanese battleship Ise",
+  "name": "IJN Ise"
+ },
+ "jds-takatsuk-naval-japan": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/JS_Takatsuki_%28DD-164%29%2C_-14_Oct._1989_a.jpg",
+  "photo_source": "commons",
+  "title": "File:JS Takatsuki (DD-164), -14 Oct. 1989 a.jpg",
+  "query": "JDS Takatsuki destroyer",
+  "name": "JDS Takatsuk"
+ },
+ "jds-asagiri-naval-japan": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Asagiri_DN-SC-92-06175.jpg/960px-Asagiri_DN-SC-92-06175.jpg",
+  "photo_source": "commons",
+  "title": "File:Asagiri DN-SC-92-06175.jpg",
+  "query": "JDS Asagiri destroyer",
+  "name": "JDS Asagiri"
+ },
+ "hms-type-21-naval-greatbritain": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/HMS_AMAZON_British_sloop%2C_%281865-1866%29_%2850999645605%29.jpg/960px-HMS_AMAZON_British_sloop%2C_%281865-1866%29_%2850999645605%29.jpg",
+  "photo_source": "commons",
+  "title": "File:HMS AMAZON British sloop, (1865-1866) (50999645605).jpg",
+  "query": "Amazon class frigate HMS Amazon",
+  "name": "HMS Type 21"
+ },
+ "hms-type-22-naval-greatbritain": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/HMS_Broadsword_%2811406481306%29.jpg/960px-HMS_Broadsword_%2811406481306%29.jpg",
+  "photo_source": "commons",
+  "title": "File:HMS Broadsword (11406481306).jpg",
+  "query": "Broadsword class frigate HMS Broadsword",
+  "name": "HMS Type 22"
+ },
+ "niedersachsenmissilefrigate-naval-germany": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/F208_Niedersachsen.jpg/960px-F208_Niedersachsen.jpg",
+  "photo_source": "commons",
+  "title": "File:F208 Niedersachsen.jpg",
+  "query": "F208 Niedersachsen frigate",
+  "name": "Niedersachsen missile frigate"
+ },
+ "ussbunkerhillmissilecruiser-naval-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Crew_of_the_USS_Bunker_Hill_%28CG_52%29_stand_at_attention_during_the_ship%E2%80%99s_decommissioning_ceremony.jpg/960px-Crew_of_the_USS_Bunker_Hill_%28CG_52%29_stand_at_attention_during_the_ship%E2%80%99s_decommissioning_ceremony.jpg",
+  "photo_source": "commons",
+  "title": "File:Crew of the USS Bunker Hill (CG 52) stand at attention during the ship’s decommissioning ceremony.jpg",
+  "query": "USS Bunker Hill CG-52 cruiser",
+  "name": "USS Bunker Hill missile cruiser"
+ },
+ "pr.971nuclearpoweredsubmarine-naval-ussr": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Akula_%28Typhoon%29_class_submarine_DD-ST-85-06625.jpg/960px-Akula_%28Typhoon%29_class_submarine_DD-ST-85-06625.jpg",
+  "photo_source": "commons",
+  "title": "File:Akula (Typhoon) class submarine DD-ST-85-06625.jpg",
+  "query": "Akula class submarine",
+  "name": "Pr. 971 nuclear-powered submarine"
+ },
+ "pr.11540missilefrigate-naval-ussr": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Frigate_Neustrashimy_%28FF_712%29_188.jpg/960px-Frigate_Neustrashimy_%28FF_712%29_188.jpg",
+  "photo_source": "commons",
+  "title": "File:Frigate Neustrashimy (FF 712) 188.jpg",
+  "query": "Neustrashimy class frigate",
+  "name": "Pr. 11540 missile frigate"
+ },
+ "usslongbeachnuclearpoweredmiss-naval-usa": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/ASROC_aboard_USS_Long_Beach_%28CGN-9%29%2C_c1962.jpg",
+  "photo_source": "commons",
+  "title": "File:ASROC aboard USS Long Beach (CGN-9), c1962.jpg",
+  "query": "USS Long Beach CGN-9 cruiser",
+  "name": "USS Long Beach nuclear-powered missile cruiser"
+ },
+ "pr.1144nuclearpoweredcruiser-naval-ussr": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/On_board_the_nuclear-powered_cruiser_Peter_the_Great_%28Pyotr_Velikiy%29.jpeg/960px-On_board_the_nuclear-powered_cruiser_Peter_the_Great_%28Pyotr_Velikiy%29.jpeg",
+  "photo_source": "commons",
+  "title": "File:On board the nuclear-powered cruiser Peter the Great (Pyotr Velikiy).jpeg",
+  "query": "Pyotr Velikiy cruiser",
+  "name": "Pr. 1144 nuclear-powered cruiser"
+ },
+ "hmstype22missilefrigate-naval-greatbritain": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/HMS_Broadsword_%2811406481306%29.jpg/960px-HMS_Broadsword_%2811406481306%29.jpg",
+  "photo_source": "commons",
+  "title": "File:HMS Broadsword (11406481306).jpg",
+  "query": "Broadsword class frigate HMS Broadsword",
+  "name": "HMS Type 22 missile frigate"
+ },
+ "hmstype21missilefrigate-naval-greatbritain": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/HMS_AMAZON_British_sloop%2C_%281865-1866%29_%2850999645605%29.jpg/960px-HMS_AMAZON_British_sloop%2C_%281865-1866%29_%2850999645605%29.jpg",
+  "photo_source": "commons",
+  "title": "File:HMS AMAZON British sloop, (1865-1866) (50999645605).jpg",
+  "query": "Amazon class frigate HMS Amazon",
+  "name": "HMS Type 21 missile frigate"
+ },
+ "usssouthcarolinamissilecruiser-naval-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/An_elevated_bow_view_of_the_nuclear-powered_guided_missile_cruiser_USS_VIRGINIA_%28CGN_38%29_and_USS_SOUTH_CAROLINA_%28CGN_37%29_underway_-_DPLA_-_68c224bd40940b3b2e0e37e07b19636e.jpeg/960px-thumbnail.jpeg",
+  "photo_source": "commons",
+  "title": "File:An elevated bow view of the nuclear-powered guided missile cruiser USS VIRGINIA (CGN 38) and USS SOUTH CAROLINA (CGN 37) underway - DPLA - 68c224bd40940b3b2e0e37e07b19636e.jpeg",
+  "query": "USS South Carolina CGN-37 cruiser",
+  "name": "USS South Carolina missile cruiser"
+ },
+ "pr.11661kmissilefrigate-naval-ussr": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Gepard_3.9_frigate_Quang_Trung_%28016%29_of_Vietnam_People%27s_Navy_in_MILAN2022_-_2.jpg/960px-Gepard_3.9_frigate_Quang_Trung_%28016%29_of_Vietnam_People%27s_Navy_in_MILAN2022_-_2.jpg",
+  "photo_source": "commons",
+  "title": "File:Gepard 3.9 frigate Quang Trung (016) of Vietnam People's Navy in MILAN2022 - 2.jpg",
+  "query": "Gepard class frigate Project 11661",
+  "name": "Pr. 11661K missile frigate"
+ },
+ "hnlmskareldoormanmissilefrigat-naval-netherlands": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/6_Multi_function_support_ship_Karel_Doorman.jpg/960px-6_Multi_function_support_ship_Karel_Doorman.jpg",
+  "photo_source": "commons",
+  "title": "File:6 Multi function support ship Karel Doorman.jpg",
+  "query": "HNLMS Karel Doorman frigate F827",
+  "name": "HNLMS Karel Doorman missile frigate"
+ },
+ "pr.61mkashinclassdestroyer-naval-ussr": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/27KashinClassRefuellingOffMoroccoJan1970.jpg",
+  "photo_source": "commons",
+  "title": "File:27KashinClassRefuellingOffMoroccoJan1970.jpg",
+  "query": "Kashin class destroyer",
+  "name": "Pr. 61M Kashin-class destroyer"
+ },
+ "ussknoxmissilefrigate-naval-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Aerial_starboard_bow_view_of_the_frigate_USS_KNOX_%28FF_1052%29_underway._%28SUBSTANDARD%29_-_DPLA_-_11fa4490a9f066c36917d8b32b23285e.jpeg/960px-Aerial_starboard_bow_view_of_the_frigate_USS_KNOX_%28FF_1052%29_underway._%28SUBSTANDARD%29_-_DPLA_-_11fa4490a9f066c36917d8b32b23285e.jpeg",
+  "photo_source": "commons",
+  "title": "File:Aerial starboard bow view of the frigate USS KNOX (FF 1052) underway. (SUBSTANDARD) - DPLA - 11fa4490a9f066c36917d8b32b23285e.jpeg",
+  "query": "USS Knox FF-1052 frigate",
+  "name": "USS Knox missile frigate"
+ },
+ "hmstype12imissilefrigate-naval-greatbritain": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/British_light_cruiser_HMS_Leander_%2875%29_underway_at_sea_in_1945.jpg",
+  "photo_source": "commons",
+  "title": "File:British light cruiser HMS Leander (75) underway at sea in 1945.jpg",
+  "query": "Leander class frigate HMS Leander",
+  "name": "HMS Type 12I missile frigate"
+ },
+ "pr.11352missilepatrolship-naval-ussr": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Ilyushin_Il-38_flies_over_a_Krivak-class_frigate_in_1979.jpg",
+  "photo_source": "commons",
+  "title": "File:Ilyushin Il-38 flies over a Krivak-class frigate in 1979.jpg",
+  "query": "Krivak class frigate Project 1135",
+  "name": "Pr. 11352 missile patrol ship"
+ },
+ "hnlmswalrusclass-naval-netherlands": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Dutch_submarine_HNLMS_Walrus_%28SSK_S802%29.jpg/960px-Dutch_submarine_HNLMS_Walrus_%28SSK_S802%29.jpg",
+  "photo_source": "commons",
+  "title": "File:Dutch submarine HNLMS Walrus (SSK S802).jpg",
+  "query": "Walrus class submarine HNLMS",
+  "name": "HNLMS Walrus-class"
+ },
+ "germanmissilefrigatebadenwürtt-naval-germany": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/1_The_frigate_F222_Baden-W%C3%BCrttemberg_is_towed_by_two_tugs_of_the_company_L%C3%BCtgen_%26_Reimers_over_the_stern.jpg/960px-1_The_frigate_F222_Baden-W%C3%BCrttemberg_is_towed_by_two_tugs_of_the_company_L%C3%BCtgen_%26_Reimers_over_the_stern.jpg",
+  "photo_source": "commons",
+  "title": "File:1 The frigate F222 Baden-Württemberg is towed by two tugs of the company Lütgen & Reimers over the stern.jpg",
+  "query": "Baden-Wurttemberg frigate F222",
+  "name": "German missile frigate Baden-Württemberg"
+ },
+ "germanmissilefrigatesachsen-naval-germany": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/German_frigate_SACHSEN_firing_exercise_%2822199862479%29.jpg/960px-German_frigate_SACHSEN_firing_exercise_%2822199862479%29.jpg",
+  "photo_source": "commons",
+  "title": "File:German frigate SACHSEN firing exercise (22199862479).jpg",
+  "query": "Sachsen frigate F219",
+  "name": "German missile frigate Sachsen"
+ },
+ "britishmissilesubmarinehmsswif-naval-greatbritain": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Model_of_HMS_Swiftsure_%28S126%29.JPG/960px-Model_of_HMS_Swiftsure_%28S126%29.JPG",
+  "photo_source": "commons",
+  "title": "File:Model of HMS Swiftsure (S126).JPG",
+  "query": "HMS Swiftsure submarine S126",
+  "name": "British missile submarine HMS Swiftsure"
+ },
+ "sovietmissilesubmarinepr.885-naval-ussr": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Model_Yasen-class_submarine_at_the_exhibition_%C2%ABArmy_2016%C2%BB.jpg/960px-Model_Yasen-class_submarine_at_the_exhibition_%C2%ABArmy_2016%C2%BB.jpg",
+  "photo_source": "commons",
+  "title": "File:Model Yasen-class submarine at the exhibition «Army 2016».jpg",
+  "query": "Yasen class submarine Severodvinsk",
+  "name": "Soviet missile submarine Pr.885"
+ },
+ "americanmissilecruiserussalban-naval-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Library_aboard_USS_Albany_%28CG-10%29%2C_circa_in_1977.jpg/960px-Library_aboard_USS_Albany_%28CG-10%29%2C_circa_in_1977.jpg",
+  "photo_source": "commons",
+  "title": "File:Library aboard USS Albany (CG-10), circa in 1977.jpg",
+  "query": "USS Albany CG-10 cruiser",
+  "name": "American missile cruiser USS Albany"
+ },
+ "sovietmissiledestroyerpr.956-naval-ussr": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/A_port_view_of_the_Soviet_Sovremenny_class_destroyer_BEZUPRECHNY_underway._The_ship_is_observing_NATO_ships_participating_in_exercise_NORTHERN_WEDDING_%2786_DN-SC-87-04473.jpg/960px-thumbnail.jpg",
+  "photo_source": "commons",
+  "title": "File:A port view of the Soviet Sovremenny class destroyer BEZUPRECHNY underway. The ship is observing NATO ships participating in exercise NORTHERN WEDDING '86 DN-SC-87-04473.jpg",
+  "query": "Sovremennyy class destroyer",
+  "name": "Soviet missile destroyer Pr.956"
+ },
+ "jdsasashio-naval-japan": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Harushio_class_submarine%2C_-Port_of_Sakata_-6_Aug._2010_a.jpg",
+  "photo_source": "commons",
+  "title": "File:Harushio class submarine, -Port of Sakata -6 Aug. 2010 a.jpg",
+  "query": "JDS Asashio submarine",
+  "name": "JDS Asashio"
+ },
+ "lightcruiserijnsendai-naval-japan": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Sendai_class_light_cruiser.jpg",
+  "photo_source": "commons",
+  "title": "File:Sendai class light cruiser.jpg",
+  "query": "Japanese cruiser Sendai",
+  "name": "light cruiser IJN Sendai"
+ },
+ "dreadnoughthmscenturion-naval-greatbritain": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Battleship_HMS_Centurion_-_IWM_Q_75214.jpg",
+  "photo_source": "commons",
+  "title": "File:Battleship HMS Centurion - IWM Q 75214.jpg",
+  "query": "HMS Centurion battleship 1911",
+  "name": "dreadnought HMS Centurion"
+ },
+ "jdstakatsukimissiledestroyer-naval-japan": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/JS_Takatsuki_%28DD-164%29%2C_-14_Oct._1989_a.jpg",
+  "photo_source": "commons",
+  "title": "File:JS Takatsuki (DD-164), -14 Oct. 1989 a.jpg",
+  "query": "JDS Takatsuki destroyer",
+  "name": "JDS Takatsuki"
+ },
+ "rakjpz2(hot)-tank-germany": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Een_MBB_Bo_105_met_HOT_anti-tank_wapensysteem_tijdens_de_vlucht%3B_hetzelfde_systeem_is_ook_op_de_%22Raketenjagdpanzer%22_van_het_Duitse_Leger_aangebracht_zoals_op_de_onderste_foto_te_zien_is_%282157_033035%29.jpg/960px-thumbnail.jpg",
+  "photo_source": "commons",
+  "title": "File:Een MBB Bo 105 met HOT anti-tank wapensysteem tijdens de vlucht; hetzelfde systeem is ook op de \"Raketenjagdpanzer\" van het Duitse Leger aangebracht zoals op de onderste foto te zien is (2157 033035).jpg",
+  "query": "Raketenjagdpanzer HOT",
+  "name": "RakJPz 2 (HOT)"
+ },
+ "ss563tang-naval-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/USS_Tang_%28SS-563%29.jpg/960px-USS_Tang_%28SS-563%29.jpg",
+  "photo_source": "commons",
+  "title": "File:USS Tang (SS-563).jpg",
+  "query": "USS Tang SS-563 submarine",
+  "name": "SS-563 Tang"
+ },
+ "sovetskijsoyuz-naval-usa": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/BalticShipyard26June1941.jpg",
+  "photo_source": "commons",
+  "title": "File:BalticShipyard26June1941.jpg",
+  "query": "Sovetsky Soyuz battleship",
+  "name": "Sovetskij Soyuz"
+ },
+ "amx32105-tank-france": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/AMX-32-40_vu_de_face.jpg/960px-AMX-32-40_vu_de_face.jpg",
+  "photo_source": "commons",
+  "title": "File:AMX-32-40 vu de face.jpg",
+  "query": "AMX-32 tank",
+  "name": "AMX-32 105"
+ },
+ "mars15-tank-france": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/People_at_the_Champ-de-Mars15.JPG/960px-People_at_the_Champ-de-Mars15.JPG",
+  "photo_source": "commons",
+  "title": "File:People at the Champ-de-Mars15.JPG",
+  "query": "intitle:mars15",
+  "name": "Mars 15"
+ },
+ "l3-naval-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/L-3_Museum.JPG/960px-L-3_Museum.JPG",
+  "photo_source": "commons",
+  "title": "File:L-3 Museum.JPG",
+  "query": "L-3 Soviet submarine",
+  "name": "L-3"
+ },
+ "itpsv90-tank-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Marksman_SPAAG.jpg/960px-Marksman_SPAAG.jpg",
+  "photo_source": "commons",
+  "title": "File:Marksman SPAAG.jpg",
+  "query": "ItPsV 90 Marksman",
+  "name": "ItPsV 90"
+ },
+ "“novorossiysk”-naval-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Cruiser_%22Mikhail_Kutuzov%22_Novorossiysk.jpg/960px-Cruiser_%22Mikhail_Kutuzov%22_Novorossiysk.jpg",
+  "photo_source": "commons",
+  "title": "File:Cruiser \"Mikhail Kutuzov\" Novorossiysk.jpg",
+  "query": "intitle:novorossiysk",
+  "name": "“Novorossiysk”"
+ },
+ "heavycruiserijnmogami-naval-japan": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/IJN_heavy_cruiser_MOGAMI_1944.jpg",
+  "photo_source": "commons",
+  "title": "File:IJN heavy cruiser MOGAMI 1944.jpg",
+  "query": "Japanese cruiser Mogami 1935",
+  "name": "heavy cruiser IJN Mogami"
+ },
+ "sidam25-tank-usa": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/SIDAM-IT.JPG",
+  "photo_source": "commons",
+  "title": "File:SIDAM-IT.JPG",
+  "query": "SIDAM 25",
+  "name": "SIDAM 25"
+ },
+ "ussbelknapmissilecruiser-naval-usa": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Aft_view_of_USS_Belknap_%28CG-26%29_underway%2C_circa_in_the_1980s.jpg",
+  "photo_source": "commons",
+  "title": "File:Aft view of USS Belknap (CG-26) underway, circa in the 1980s.jpg",
+  "query": "USS Belknap CG-26 cruiser",
+  "name": "USS Belknap Missile cruiser"
+ },
+ "veak40-tank-sweden": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Veak_%28koe_ek%29.png",
+  "photo_source": "commons",
+  "title": "File:Veak (koe ek).png",
+  "query": "intitle:veak",
+  "name": "VEAK 40"
+ },
+ "lightcruiserhmsdido-naval-greatbritain": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Cruiser_HMS_Dido_used_a_depot_ship_-_IWM_Q_75189.jpg",
+  "photo_source": "commons",
+  "title": "File:Cruiser HMS Dido used a depot ship - IWM Q 75189.jpg",
+  "query": "HMS Dido cruiser",
+  "name": "light cruiser HMS Dido"
+ },
+ "lightcruiserusshelena-naval-usa": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Bow_view_of_USS_Helena_%28CL-50%29_at_the_Mare_Island_Naval_Shipyard%2C_circa_in_July_1942.jpg",
+  "photo_source": "commons",
+  "title": "File:Bow view of USS Helena (CL-50) at the Mare Island Naval Shipyard, circa in July 1942.jpg",
+  "query": "USS Helena CL-50 cruiser",
+  "name": "light cruiser USS Helena"
+ },
+ "battleshiptennessee-naval-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/BB-43-LVT-okinawa.jpg/960px-BB-43-LVT-okinawa.jpg",
+  "photo_source": "commons",
+  "title": "File:BB-43-LVT-okinawa.jpg",
+  "query": "USS Tennessee BB-43 battleship",
+  "name": "Battleship Tennessee"
+ },
+ "battleshipnevada-naval-usa": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/OS2U_is_hoisted_aboard_USS_Nevada_%28BB-36%29_c1944.jpg/960px-OS2U_is_hoisted_aboard_USS_Nevada_%28BB-36%29_c1944.jpg",
+  "photo_source": "commons",
+  "title": "File:OS2U is hoisted aboard USS Nevada (BB-36) c1944.jpg",
+  "query": "USS Nevada BB-36 battleship",
+  "name": "Battleship Nevada"
+ },
+ "battleshiporion-naval-greatbritain": {
+  "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Battleship_HMS_Orion_-_IWM_Q_75219.jpg/960px-Battleship_HMS_Orion_-_IWM_Q_75219.jpg",
+  "photo_source": "commons",
+  "title": "File:Battleship HMS Orion - IWM Q 75219.jpg",
+  "query": "HMS Orion battleship 1910",
+  "name": "Battleship Orion"
+ },
+ "battleshipcolossus-naval-greatbritain": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Battleship_HMS_Colossus_-_IWM_Q_75221.jpg",
+  "photo_source": "commons",
+  "title": "File:Battleship HMS Colossus - IWM Q 75221.jpg",
+  "query": "HMS Colossus battleship 1910",
+  "name": "Battleship Colossus"
+ },
+ "battleshipcenturion-naval-greatbritain": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Battleship_HMS_Centurion_-_IWM_Q_75214.jpg",
+  "photo_source": "commons",
+  "title": "File:Battleship HMS Centurion - IWM Q 75214.jpg",
+  "query": "HMS Centurion battleship 1911",
+  "name": "Battleship Centurion"
+ },
+ "lightcruisersendai-naval-japan": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Sendai_class_light_cruiser.jpg",
+  "photo_source": "commons",
+  "title": "File:Sendai class light cruiser.jpg",
+  "query": "Japanese cruiser Sendai",
+  "name": "Light cruiser Sendai"
+ },
+ "lightcruiserdido-naval-greatbritain": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Cruiser_HMS_Dido_used_a_depot_ship_-_IWM_Q_75189.jpg",
+  "photo_source": "commons",
+  "title": "File:Cruiser HMS Dido used a depot ship - IWM Q 75189.jpg",
+  "query": "HMS Dido cruiser",
+  "name": "Light cruiser Dido"
+ },
+ "mogamiheavycruiser-naval-japan": {
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/IJN_heavy_cruiser_MOGAMI_1944.jpg",
+  "photo_source": "commons",
+  "title": "File:IJN heavy cruiser MOGAMI 1944.jpg",
+  "query": "Japanese cruiser Mogami 1935",
+  "name": "Mogami Heavy Cruiser"
+ }
+}
